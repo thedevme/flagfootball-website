@@ -204,5 +204,21 @@
     "img": "girl-runner.png",
     "alt": "A girls flag football player running with the ball",
     "date": "2026-11-28"
+  },
+  {
+    "slug": "flag-football-positions-explained",
+    "n": "19",
+    "pillar": {
+      "n": "02",
+      "k": "players",
+      "name": "Players"
+    },
+    "title": "Flag Football Positions Explained for Girls and Parents",
+    "short": "Flag football positions explained",
+    "desc": "The rulebook names only two offensive jobs. Quarterback, center, receiver and defender explained in plain words for girls flag football.",
+    "read": 5,
+    "img": "girl-defender.png",
+    "alt": "A girls flag football defender",
+    "date": "2026-12-04"
   }
 ]
