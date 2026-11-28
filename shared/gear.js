@@ -7,16 +7,17 @@
   if (!mount) return;
 
   const css = `
-.gear{margin:36px 0;padding:26px;border:1px solid var(--line,#2a2d32);border-radius:14px;background:var(--bg2,#15171a)}
+.gear{margin:32px 0;padding:20px;border:1px solid var(--line,#2a2d32);border-radius:14px;background:var(--bg2,#15171a)}
 .gear .k{font:700 12px Inter,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--orange,#f26a1b)}
-.gear h3{font:900 30px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;margin:8px 0 6px}
+.gear h3{font:900 24px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;margin:8px 0 6px}
 .gear .sub{margin:0 0 18px;font:400 14px/1.5 Inter,sans-serif;color:var(--muted,#9a9790)}
-.gear ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
-.gear li{display:flex;flex-direction:column;gap:10px;padding:14px;border:1px solid var(--line,#2a2d32);border-radius:10px;background:var(--bg3,#1c1f23)}
-.gear li img{width:100%;aspect-ratio:1/1;object-fit:contain;border-radius:6px;background:#fff}
-.gear .name{font:700 15px/1.3 Inter,sans-serif}
-.gear .why{font:400 13px/1.45 Inter,sans-serif;color:var(--muted,#9a9790);flex:1}
-.gear a.buy{align-self:flex-start;padding:9px 16px;border-radius:999px;background:var(--orange,#f26a1b);color:#fff;font:700 13px Inter,sans-serif}
+.gear ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media(max-width:560px){.gear ul{grid-template-columns:1fr}.gear li{display:grid!important;grid-template-columns:84px 1fr;column-gap:12px;align-items:start}.gear li img{grid-row:1/span 3;width:84px!important}}
+.gear li{display:flex;flex-direction:column;gap:8px;padding:10px;border:1px solid var(--line,#2a2d32);border-radius:10px;background:var(--bg3,#1c1f23)}
+.gear li img{width:100%;max-width:120px;align-self:center;aspect-ratio:1/1;object-fit:contain;border-radius:6px;background:#fff}
+.gear .name{font:700 13px/1.3 Inter,sans-serif}
+.gear .why{font:400 12px/1.4 Inter,sans-serif;color:var(--muted,#9a9790);flex:1}
+.gear a.buy{align-self:flex-start;padding:7px 13px;border-radius:999px;background:var(--orange,#f26a1b);color:#fff;font:700 12px Inter,sans-serif}
 .gear .note{margin:16px 0 0;font:400 12px/1.5 Inter,sans-serif;color:var(--muted,#9a9790)}`;
 
   const el = (tag, cls, text) => {

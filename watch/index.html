@@ -168,8 +168,8 @@ section { padding: 100px 0; }
       <div class="eyebrow">On YouTube</div>
       <h1>Explained<br><i>in pictures.</i></h1>
       <p>The book's drawings, animated. Each video takes one rule or question from the 2026–27 NFHS high school rules and walks through it, play by play.</p>
-      <div class="ch"><span class="av"></span><div><b>Girls Flag Football Illustrated</b><span>@GirlsFlagFootballIllustrated</span></div></div>
-      <div class="ctas"><a class="btn" href="https://www.youtube.com/@GirlsFlagFootballIllustrated?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a><a class="btn line" href="../#buy">Get the book</a></div>
+      <div class="ch"><span class="av"></span><div><b>Girls Flag Football Illustrated</b><span>@FlagFootballIllustrated</span></div></div>
+      <div class="ctas"><a class="btn" href="https://www.youtube.com/@FlagFootballIllustrated?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a><a class="btn line" href="../#buy">Get the book</a></div>
       <div class="stats"><div><b>12</b><span>Videos planned</span></div><div><b>38</b><span>Signals drawn</span></div><div><b>26–27</b><span>NFHS rules</span></div></div>
     </div>
     <div class="reveal in" id="featured"></div>
@@ -204,7 +204,7 @@ section { padding: 100px 0; }
     <div class="trio">
       <div class="tr on reveal"><div class="k">The book</div><h3>Every rule, in full.</h3><p>All 10 rules of the 2026–27 NFHS game in plain words, all 38 signals drawn, and 45 "You make the call" situations. Read it before the season, keep it in the bag on game day.</p><a href="../#buy">Get the book →</a></div>
       <div class="tr reveal"><div class="k">The iPhone app <span class="soon">Coming soon</span></div><h3>Answers on the sideline.</h3><p>Look up a signal by number or by what the referee is doing, find a penalty by yardage, and test yourself between games.</p><a href="../#soon">See what's coming →</a></div>
-      <div class="tr reveal"><div class="k">The channel</div><h3>Watch it move.</h3><p>Plays animated from the book's drawings, one rule at a time. Free on YouTube, and a good place to start if you're brand new.</p><a href="https://www.youtube.com/@GirlsFlagFootballIllustrated" target="_blank" rel="noopener">Go to the channel →</a></div>
+      <div class="tr reveal"><div class="k">The channel</div><h3>Watch it move.</h3><p>Plays animated from the book's drawings, one rule at a time. Free on YouTube, and a good place to start if you're brand new.</p><a href="https://www.youtube.com/@FlagFootballIllustrated" target="_blank" rel="noopener">Go to the channel →</a></div>
     </div>
   </div>
 </section>
@@ -225,6 +225,7 @@ section { padding: 100px 0; }
 // To publish a video: put its YouTube id in `yt`. The card then links to YouTube and uses the YouTube thumbnail.
 // `post` is the matching Blog post folder, if there is one. The link only shows if that post is in blog/posts.json (or posts.local.json on this computer).
 const VIDEOS = [
+  { n: "04", type: "L", t: "5v5 vs 7v7 Flag Football: What Every Position Does", d: "Who lines up where, what each player does, and why rushers raise their hands.", img: "girl-quarterback.png", yt: "s4onpooTYoE", post: "flag-football-positions-explained/" },
   { n: "02", type: "L", t: "The Flag Football Route Tree, Explained", d: "All nine routes, the mistake on each, and the trick to remember them.", img: "girl-runner.png", yt: "S2XIemLqapY", post: "flag-football-route-tree-explained/" },
   { n: "03", type: "L", t: "Flag Football Has No Kickoffs. So How Do You Onside Kick?", d: "The new keep-the-ball rule: score, still trail, and take it at your own 20 on fourth down.", img: "girl-scorer.png", yt: "Y86isOWptuo", post: "can-you-keep-the-ball-after-scoring-in-flag-football/" },
   { n: "01", type: "L", t: "Flag Football Rules Explained for Beginners", d: "High school 7v7: the field, the snap, pulling flags, downs and scoring.", img: "girl-passer.png", yt: "CS0TLGBslgc", post: "how-to-play-girls-flag-football/" },
@@ -233,7 +234,6 @@ const VIDEOS = [
   { n: "15", type: "S", t: "Protecting Your Flag? That's 10 Yards.", d: "Flag guarding: hands, arms or the ball can't protect the flag.", img: "girl-carrier.png", yt: "jlNOZ0rG-Tw", thumb: "shorts/thumb-flag-guarding.jpg", post: "what-is-flag-guarding-in-flag-football/" },
   { n: "16", type: "S", t: "The Only Legal Block in Flag Football", d: "A screen: get in the path first, arms in, no contact. Anything else is 10 yards.", img: "girl-defender.png", yt: "CSYHFlkUQSc", post: "is-blocking-allowed-in-flag-football/" },
   { n: "17", type: "S", t: "No Kickoffs in Flag Football. Here's Where You Start.", d: "Each half starts with a snap from your own 14-yard line.", img: "girl-quarterback.png", yt: "yYPYg2u9fwU", post: "are-there-kickoffs-in-flag-football/" },
-  { n: "03", type: "L", t: "Girls Flag Football Positions Explained", d: "Who lines up where, and what each player is trying to do.", img: "girl-quarterback.png", yt: "" },
   { n: "09", type: "L", t: "Every Referee Signal in Girls Flag Football", d: "All 38 official signals, drawn and explained.", img: "sig-33.png", yt: "" },
   { n: "06", type: "S", t: "What to Wear to Flag Football", d: "Head to toe, before tryouts.", img: "player-legal.png", yt: "" },
   { n: "10", type: "S", t: "How Downs Work in Flag Football", d: "Four downs, the zone to gain, and what resets it.", img: "sig-08.png", yt: "" },
@@ -250,7 +250,7 @@ const watch = (v) => v.type === "S" ? `https://www.youtube.com/shorts/${v.yt}` :
 const thumb = (v) => v.thumb ? `../assets/${v.thumb}` : `https://img.youtube.com/vi/${v.yt}/hqdefault.jpg`;
 
 const f = VIDEOS[0], fl = !!f.yt;
-const channel = "https://www.youtube.com/@GirlsFlagFootballIllustrated";
+const channel = "https://www.youtube.com/@FlagFootballIllustrated";
 const cap = `<span class="cap"><span class="soon">${fl ? "Watch on YouTube" : `Video ${f.n} · Coming soon`}</span><b>${f.t}</b><small>${fl ? f.d : "Subscribe to catch it →"}</small></span>`;
 document.getElementById("featured").innerHTML = fl
   ? `<a href="${watch(f)}" target="_blank" rel="noopener" class="fv live"><span class="frame">
