@@ -179,7 +179,8 @@ section { padding: 100px 0; }
 
 <section id="posts">
   <div class="wrap">
-    <div class="sec-head reveal"><div><div class="eyebrow">Latest</div><h2>From the <i>field.</i></h2></div></div>
+    <div class="sec-head reveal"><div><div class="eyebrow">Latest · newest first</div><h2>From the <i>field.</i></h2></div></div>
+    <input id="q" type="search" placeholder="Search posts, like punt, cleats or penalties" aria-label="Search posts" style="width:100%;max-width:520px;margin:0 0 26px;padding:14px 18px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);color:var(--txt);font:500 15px Inter,sans-serif">
     <div class="grid" id="grid"><!-- cards come from blog/posts.json and posts.local.json --></div>
   </div>
 </section>
@@ -219,7 +220,7 @@ grid.innerHTML = posts.filter((p) => p.series !== "cards").map((p) => p.soon ? `
   <div class="meta"><span class="pill"><b>${p.pillar.n}</b> ${p.pillar.name}</span></div>
   <div class="art"><img src="../assets/${p.img}" alt="${p.alt}"></div>
   <h3>${p.title}</h3><p>${p.desc}</p>
-  <div class="foot"><span>${p.read} min read</span><b>Read →</b></div></a>`).join("");
+  <div class="foot"><span>${fmtDate(p.date)} · ${p.read} min read</span><b>Read →</b></div></a>`).join("");
 const live = posts.filter((p) => !p.soon).length, np = document.getElementById("nposts");
 if (live) np.textContent = String(live).padStart(2, "0"); else np.parentNode.remove();
 // the featured card links to the post once it's live; until then it points at the channel
@@ -233,11 +234,13 @@ pil.innerHTML = PILLARS.map((x) => { const c = grid.querySelectorAll(`.post[data
 let active = null;
 const apply = () => {
   pil.querySelectorAll(".pil").forEach((b) => b.classList.toggle("on", b.dataset.k === active));
-  grid.querySelectorAll(".post").forEach((c) => c.classList.toggle("hide", !!active && c.dataset.k !== active));
+  const q = (document.getElementById("q").value || "").toLowerCase().trim();
+  grid.querySelectorAll(".post").forEach((c) => c.classList.toggle("hide", (!!active && c.dataset.k !== active) || (q && !c.textContent.toLowerCase().includes(q))));
   const P = PILLARS.find((x) => x.k === active);
   note.innerHTML = P ? `Showing <b style="color:var(--txt)">${P.t}</b><button type="button" id="clear">Show all</button>` : "";
   const c = document.getElementById("clear"); if (c) c.onclick = () => { active = null; apply(); };
 };
+document.getElementById("q").oninput = apply;
 pil.querySelectorAll(".pil").forEach((b) => b.onclick = () => { active = active === b.dataset.k ? null : b.dataset.k; apply(); document.getElementById("posts").scrollIntoView({ behavior: "smooth" }); });
 });
 </script>

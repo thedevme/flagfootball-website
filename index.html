@@ -559,7 +559,7 @@ postsReady.then((posts) => {
   const cards = posts.filter((p) => p.home).sort((a, b) => (b.home === "featured") - (a.home === "featured"));
   document.getElementById("fn-grid").insertAdjacentHTML("afterbegin", cards.map((p) => p.soon
     ? `<div class="fn-card${p.home === "featured" ? " big" : ""}"><span class="fn-n">${p.n}</span><span class="fn-pill"><b>${p.pillar.n}</b> ${p.pillar.name}</span><img src="assets/${p.img}" alt="${p.alt}"><div class="fn-t"><h3>${p.short}</h3><p>${p.desc}</p><span class="fn-soon">Coming soon</span></div></div>`
-    : `<a class="fn-card${p.home === "featured" ? " big" : ""}" href="blog/${p.slug}/"><span class="fn-n">${p.n}</span><span class="fn-pill"><b>${p.pillar.n}</b> ${p.pillar.name}</span><img src="assets/${p.img}" alt="${p.alt}"><div class="fn-t">${p.home === "featured" ? '<span class="fn-new">New</span>' : ""}<h3>${p.short}</h3><p>${p.desc}</p><span class="fn-go">Read the post →</span></div></a>`).join(""));
+    : `<a class="fn-card${p.home === "featured" ? " big" : ""}" href="blog/${p.slug}/"><span class="fn-n">${p.n}</span><span class="fn-pill"><b>${p.pillar.n}</b> ${p.pillar.name}</span><img src="assets/${p.img}" alt="${p.alt}"><div class="fn-t">${p.home === "featured" ? '<span class="fn-new">New</span>' : ""}<div class="fn-d" style="font:600 12px Inter;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 6px">${fmtDate(p.date)}</div><h3>${p.short}</h3><p>${p.desc}</p><span class="fn-go">Read the post →</span></div></a>`).join(""));
 });
 </script>
 <script src="shared/book3d.js"></script>

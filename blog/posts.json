@@ -13,7 +13,8 @@
     "read": 7,
     "img": "girl-passer.png",
     "alt": "A girls flag football player throwing a pass",
-    "home": "featured"
+    "home": "featured",
+    "date": "2026-10-26"
   },
   {
     "slug": "is-punting-legal-in-girls-flag-football",
@@ -29,7 +30,8 @@
     "read": 6,
     "img": "girl-kicker.png",
     "alt": "A girls flag football player punting the ball",
-    "home": "card"
+    "home": "card",
+    "date": "2026-10-26"
   },
   {
     "slug": "can-you-keep-the-ball-after-scoring-in-flag-football",
@@ -46,7 +48,8 @@
     "desc": "Yes, if you're still behind. Fourth down at your own 20. New for 2026–27.",
     "read": 3,
     "img": "girl-scorer.png",
-    "alt": "A girls flag football player holding the ball"
+    "alt": "A girls flag football player holding the ball",
+    "date": "2026-10-26"
   },
   {
     "slug": "do-you-have-to-declare-a-punt-in-flag-football",
@@ -63,7 +66,8 @@
     "desc": "Yes. Tell the referee first, and once it's declared you have to kick. 5 seconds after the snap.",
     "read": 3,
     "img": "girl-kicker.png",
-    "alt": "A girls flag football player punting the ball"
+    "alt": "A girls flag football player punting the ball",
+    "date": "2026-10-26"
   },
   {
     "slug": "what-happens-if-your-flag-belt-falls-off",
@@ -80,7 +84,8 @@
     "desc": "The play keeps going. A one-hand touch between the shoulders and knees ends it.",
     "read": 3,
     "img": "girl-carrier.png",
-    "alt": "A girls flag football player running with the ball"
+    "alt": "A girls flag football player running with the ball",
+    "date": "2026-10-26"
   },
   {
     "slug": "what-is-flag-guarding-in-flag-football",
@@ -97,7 +102,8 @@
     "desc": "The runner can't use her hand, arm or the ball to fight off a defender. 10 yards, signal 38.",
     "read": 3,
     "img": "girl-runner.png",
-    "alt": "A girls flag football player running, one arm out"
+    "alt": "A girls flag football player running, one arm out",
+    "date": "2026-10-26"
   },
   {
     "slug": "flag-football-route-tree-explained",
@@ -112,7 +118,8 @@
     "desc": "All nine routes: how deep, which way to cut, the mistake on each, and the odd-out, even-in trick.",
     "read": 8,
     "img": "girl-runner.png",
-    "alt": "A girls flag football receiver running her route, one arm out"
+    "alt": "A girls flag football receiver running her route, one arm out",
+    "date": "2026-10-29"
   },
   {
     "slug": "is-blocking-allowed-in-flag-football",
@@ -129,7 +136,8 @@
     "desc": "The only legal block is a screen. Get there first, arms in, no contact. 10 yards if you don't.",
     "read": 3,
     "img": "girl-defender.png",
-    "alt": "A girls flag football player in a wide, set stance, seen from behind"
+    "alt": "A girls flag football player in a wide, set stance, seen from behind",
+    "date": "2026-10-29"
   },
   {
     "slug": "are-there-kickoffs-in-flag-football",
@@ -146,7 +154,8 @@
     "desc": "No kickoffs. Each half starts with a snap from your own 14-yard line.",
     "read": 3,
     "img": "girl-quarterback.png",
-    "alt": "A girls flag football quarterback with the ball, looking downfield"
+    "alt": "A girls flag football quarterback with the ball, looking downfield",
+    "date": "2026-10-29"
   },
   {
     "slug": "high-school-girls-flag-football-rules-parents-guide",
@@ -161,7 +170,8 @@
     "desc": "Seven players, 48 minutes, no contact. The 2026–27 NFHS high school girls flag football rules, summed up for parents on one page.",
     "read": 5,
     "img": "girl-quarterback.png",
-    "alt": "A girls flag football quarterback with the ball, looking downfield"
+    "alt": "A girls flag football quarterback with the ball, looking downfield",
+    "date": "2026-11-26"
   },
   {
     "slug": "do-you-kick-field-goals-in-flag-football",
@@ -176,7 +186,8 @@
     "desc": "Only if your state allows it. Under 2026–27 NFHS rules a field goal is a place kick from a placeholder, worth 3 points, and it needs state adoption.",
     "read": 4,
     "img": "girl-kicker.png",
-    "alt": "A girls flag football player kicking the ball"
+    "alt": "A girls flag football player kicking the ball",
+    "date": "2026-11-27"
   },
   {
     "slug": "what-to-buy-for-high-school-girls-flag-football",
@@ -191,6 +202,7 @@
     "desc": "What the 2026–27 NFHS rules require every player to wear, what's optional, and what to ask the coach before you spend a dollar.",
     "read": 6,
     "img": "girl-runner.png",
-    "alt": "A girls flag football player running with the ball"
+    "alt": "A girls flag football player running with the ball",
+    "date": "2026-11-28"
   }
 ]

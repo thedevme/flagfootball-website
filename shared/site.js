@@ -17,7 +17,8 @@
   const get = (f) => fetch(new URL("blog/" + f, root_)).then((r) => (r.ok ? r.json() : [])).catch(() => []);
   window.postsReady = Promise.all([get("posts.json"), get("posts.local.json")])
     .then(([pub, drafts]) => [...pub.filter((p) => !drafts.some((d) => d.slug === p.slug)), ...drafts.map((p) => ({ ...p, draft: true }))]
-      .sort((a, b) => b.n.localeCompare(a.n)));
+      .sort((a, b) => (b.date || "").localeCompare(a.date || "") || b.n.localeCompare(a.n)));
+  window.fmtDate = (d) => d ? new Date(d + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" }) : "";
   window.postIsLive = (posts, slug) => posts.some((p) => p.slug === slug && !p.soon);
   // alt text for the illustrations, used by cards that pages build in script
   const ALT = {

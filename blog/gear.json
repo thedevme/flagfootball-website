@@ -39,7 +39,7 @@
       ]
     },
     "do-you-have-to-declare-a-punt-in-flag-football": {
-      "heading": "Gear for practicing the punt",
+      "heading": "Cones for punt drills",
       "items": [
         {
           "name": "YISSVIC 20 ft agility ladder with cones",
@@ -126,7 +126,7 @@
     },
     "is-blocking-allowed-in-flag-football": {
       "heading": "The one protective item that is required",
-      "sub": "High school rules require every player to wear a mouth protector. High school rules say a mouth protector can't have attachments that don't protect the teeth or mouth. They don't say whether a strap counts, so ask your coach before you buy a strapped one.",
+      "sub": "High school rules require every player to wear a mouth protector. Ask your coach before you buy a strapped one, since the rules only bar attachments that don't protect the teeth or mouth.",
       "items": [
         {
           "name": "Nxtrnd Two Pro football mouth guard, permanent strap",
@@ -143,7 +143,7 @@
       ]
     },
     "are-there-kickoffs-in-flag-football": {
-      "heading": "Game-day gear",
+      "heading": "Game-day gear for kickoffs",
       "items": [
         {
           "name": "Takeya Actives insulated 32 oz water bottle",
@@ -167,7 +167,7 @@
     },
     "high-school-girls-flag-football-rules-parents-guide": {
       "heading": "Starter gear for the season",
-      "sub": "High school rules say a mouth protector can't have attachments that don't protect the teeth or mouth. They don't say whether a strap counts, so ask your coach before you buy a strapped one.",
+      "sub": "Ask your coach before you buy a strapped mouth protector.",
       "items": [
         {
           "name": "Nxtrnd Two Pro football mouth guard, permanent strap",
@@ -191,11 +191,11 @@
     },
     "do-you-kick-field-goals-in-flag-football": {
       "heading": "For kicking practice",
-      "sub": "Only if your state allows tees. A tee can lift the ball no more than 2 inches.",
+      "sub": "Only if your state allows tees. Where tees are allowed, they can lift the ball no more than 2 inches off the ground.",
       "items": [
         {
           "name": "Champion Sports heavy-duty kicking tee, 2 inch",
-          "why": "4.8 stars from over 700 reviews. Two inches is the tallest tee the high school rulebook allows.",
+          "why": "4.8 stars from over 700 reviews. Two inches is the tallest tee the high school rulebook allows, where a state permits tees.",
           "asin": "B0039KM4IO",
           "img": "https://m.media-amazon.com/images/I/71oC1Klm9CL._AC_SL500_.jpg"
         }
@@ -203,7 +203,7 @@
     },
     "what-to-buy-for-high-school-girls-flag-football": {
       "heading": "A first-season shopping list",
-      "sub": "Ask the coach first. High school rules say a mouth protector can't have attachments that don't protect the teeth or mouth. They don't say whether a strap counts, so ask your coach before you buy a strapped one.",
+      "sub": "Ask the coach first. Ask your coach before you buy a strapped mouth protector.",
       "items": [
         {
           "name": "Adjustable flag football belt set, with belt and flags",
@@ -279,7 +279,7 @@
       ]
     },
     "flag-football-routes-first-five-to-learn": {
-      "heading": "Gear for practicing routes",
+      "heading": "Gear for practicing your first routes",
       "items": [
         {
           "name": "YISSVIC 20 ft agility ladder with cones",
@@ -308,7 +308,7 @@
     },
     "is-flag-football-safe-for-girls": {
       "heading": "Basics worth having",
-      "sub": "No equipment can remove the risk of concussion, and the NFHS doesn't test or approve equipment. High school rules say a mouth protector can't have attachments that don't protect the teeth or mouth. They don't say whether a strap counts, so ask your coach before you buy a strapped one.",
+      "sub": "No equipment can remove the risk of concussion, and the NFHS doesn't test or approve equipment. Ask your coach before you buy a strapped mouth protector.",
       "items": [
         {
           "name": "Shock Doctor BOLT football mouth guard, built-in strap",
@@ -350,7 +350,7 @@
     },
     "flag-football-uniform-and-equipment-rules": {
       "heading": "Gear to check against the list",
-      "sub": "Your state can set the flag style. High school rules say a mouth protector can't have attachments that don't protect the teeth or mouth. They don't say whether a strap counts, so ask your coach before you buy a strapped one.",
+      "sub": "Your state can set the flag style. Ask your coach before you buy a strapped mouth protector.",
       "items": [
         {
           "name": "Adjustable flag football belt set, with belt and flags",
@@ -390,7 +390,7 @@
       ]
     },
     "how-scoring-works-in-flag-football": {
-      "heading": "Game-day gear",
+      "heading": "Pack the bag for game day",
       "items": [
         {
           "name": "Takeya Actives insulated 32 oz water bottle",
@@ -408,7 +408,7 @@
     },
     "how-to-get-on-a-high-school-girls-flag-football-team": {
       "heading": "For tryouts",
-      "sub": "Ask the coach first. High school rules say a mouth protector can't have attachments that don't protect the teeth or mouth. They don't say whether a strap counts, so ask your coach before you buy a strapped one.",
+      "sub": "Ask the coach first. Ask your coach before you buy a strapped mouth protector.",
       "items": [
         {
           "name": "Nxtrnd Two Pro football mouth guard, permanent strap",
@@ -443,5 +443,5 @@
       ]
     }
   },
-  "_how_to_fill": "Generated by tools/gear-build/build_gear.py. Edit the catalog there, or edit this file by hand. Products were checked on Amazon on 2026-11-25. Leave items empty to keep a post's box hidden."
+  "_how_to_fill": "Edit this file by hand. tools/gear-build/build_gear.py only covers the first 9 posts, so do not rerun it or it will overwrite the other 14. Products were checked on Amazon on 2026-11-25. Leave items empty to keep a post's box hidden."
 }
