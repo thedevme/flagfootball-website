@@ -220,5 +220,21 @@
     "img": "girl-defender.png",
     "alt": "A girls flag football defender",
     "date": "2026-11-28"
+  },
+  {
+    "slug": "nfhs-flag-football-rules-changes-2026-27",
+    "n": "14",
+    "pillar": {
+      "n": "04",
+      "k": "rules",
+      "name": "Rules &amp; Signals"
+    },
+    "title": "NFHS Flag Football Rules: What Changed for 2026–27",
+    "short": "NFHS flag football rules: what changed for 2026–27",
+    "desc": "Seven players to start, three time-outs, a new way to keep the ball, and a new kick after a safety. Every 2026–27 NFHS flag football rules change, in plain words.",
+    "read": 5,
+    "img": "girl-passer.png",
+    "alt": "A girls flag football player throwing a pass",
+    "date": "2026-11-29"
   }
 ]
