@@ -236,5 +236,21 @@
     "img": "girl-passer.png",
     "alt": "A girls flag football player throwing a pass",
     "date": "2026-11-29"
+  },
+  {
+    "slug": "what-to-say-to-your-daughter-from-the-sideline-flag-football",
+    "n": "15",
+    "pillar": {
+      "n": "03",
+      "k": "parents",
+      "name": "Parents"
+    },
+    "title": "What Parents Should Say (and Not Say) From the Sideline at a Flag Football Game",
+    "short": "What parents should say from the sideline",
+    "desc": "Practical sideline advice for flag football parents: what to cheer, what to leave to the coach, and what to say in the car on the way home.",
+    "read": 4,
+    "img": "girl-scorer.png",
+    "alt": "A girls flag football player holding the ball",
+    "date": "2026-11-30"
   }
 ]
