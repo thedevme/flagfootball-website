@@ -252,5 +252,21 @@
     "img": "girl-scorer.png",
     "alt": "A girls flag football player holding the ball",
     "date": "2026-11-30"
+  },
+  {
+    "slug": "flag-football-routes-first-five-to-learn",
+    "n": "16",
+    "pillar": {
+      "n": "02",
+      "k": "players",
+      "name": "Players"
+    },
+    "title": "Flag Football Routes: The 5 Your Daughter Will Learn First",
+    "short": "The first five flag football routes to learn",
+    "desc": "Flat, slant, out, curl and comeback: the five routes most girls learn first in flag football, with depths, cuts and the mistake to avoid on each.",
+    "read": 5,
+    "img": "girl-carrier.png",
+    "alt": "A girls flag football player running with the ball",
+    "date": "2026-12-01"
   }
 ]
