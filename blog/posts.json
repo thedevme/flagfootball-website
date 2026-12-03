@@ -284,5 +284,21 @@
     "img": "girl-carrier.png",
     "alt": "A girls flag football player running with the ball",
     "date": "2026-12-02"
+  },
+  {
+    "slug": "is-flag-football-safe-for-girls",
+    "n": "18",
+    "pillar": {
+      "n": "03",
+      "k": "parents",
+      "name": "Parents"
+    },
+    "title": "Is Flag Football Safe for Girls? What Parents Should Know",
+    "short": "Is flag football safe for girls?",
+    "desc": "Flag football is a non-contact sport with rules built around safety. What the NFHS requires, the concussion signs every parent should know, and weather rules.",
+    "read": 6,
+    "img": "player-legal.png",
+    "alt": "A girls flag football player in a legal uniform",
+    "date": "2026-12-03"
   }
 ]
