@@ -316,5 +316,21 @@
     "img": "player-legal.png",
     "alt": "A girls flag football player in a legal uniform",
     "date": "2026-12-05"
+  },
+  {
+    "slug": "flag-football-drills-at-home",
+    "n": "21",
+    "pillar": {
+      "n": "03",
+      "k": "parents",
+      "name": "Parents"
+    },
+    "title": "5 Simple Flag Football Drills Your Daughter Can Do at Home",
+    "short": "Five simple flag football drills to do at home",
+    "desc": "Five flag football drills a parent can set up in a driveway or yard in 15 minutes: footwork, route cuts, catching and flag pulls.",
+    "read": 5,
+    "img": "girl-runner.png",
+    "alt": "A girls flag football player running",
+    "date": "2026-12-06"
   }
 ]
