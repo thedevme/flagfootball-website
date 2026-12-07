@@ -6,6 +6,5 @@
 # To publish a post: put its full entry in posts.json (no "soon"), drop it from posts.local.json, delete its folder line here,
 # and add it to sitemap.xml.
 blog/posts.local.json
-blog/how-scoring-works-in-flag-football/
 blog/how-to-get-on-a-high-school-girls-flag-football-team/
 blog/common-flag-football-penalties/

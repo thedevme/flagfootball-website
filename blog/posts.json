@@ -332,5 +332,21 @@
     "img": "girl-runner.png",
     "alt": "A girls flag football player running",
     "date": "2026-12-06"
+  },
+  {
+    "slug": "how-scoring-works-in-flag-football",
+    "n": "22",
+    "pillar": {
+      "n": "04",
+      "k": "rules",
+      "name": "Rules &amp; Signals"
+    },
+    "title": "How Scoring Works in Flag Football: Touchdown, Extra Point and Safety (2026–27 NFHS)",
+    "short": "How scoring works in flag football",
+    "desc": "A touchdown is 6, a try is 1 or 2, a safety is 2 and a field goal is 3 where allowed. Every way to score in flag football under the 2026–27 NFHS rules.",
+    "read": 5,
+    "img": "girl-scorer.png",
+    "alt": "A girls flag football player holding the ball",
+    "date": "2026-12-07"
   }
 ]
