@@ -364,5 +364,21 @@
     "img": "girl-quarterback.png",
     "alt": "A girls flag football quarterback with the ball",
     "date": "2026-12-08"
+  },
+  {
+    "slug": "common-flag-football-penalties",
+    "n": "24",
+    "pillar": {
+      "n": "04",
+      "k": "rules",
+      "name": "Rules &amp; Signals"
+    },
+    "title": "Common Flag Football Penalties and What Each One Costs (2026–27 NFHS)",
+    "short": "Common flag football penalties",
+    "desc": "Five-yard and ten-yard penalties in high school flag football: delay of game, false start, flag guarding, holding, roughing the passer and more.",
+    "read": 6,
+    "img": "girl-defender.png",
+    "alt": "A girls flag football defender",
+    "date": "2026-12-09"
   }
 ]
